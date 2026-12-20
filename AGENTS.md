@@ -10,8 +10,8 @@ Firmware for two ESP32 boards in a campervan, logging to a Google Sheet via `app
 
 ## Build, flash, check
 - Setup once: `tools/setup.sh` (arduino-cli + **esp32 core 3.3.11**; keep this version unless asked).
-- Build: `tools/build.sh obd_logger` → `build/obd_logger/obd_logger.ino.bin`. GitHub Actions builds every push
-  (artifacts `*-firmware`).
+- Build: `tools/build.sh obd_logger` → `build/obd_logger/obd_logger.ino.bin`. For automatic builds copy `docs/github-actions-build.yml`
+  to `.github/workflows/build.yml` (artifacts `*-firmware`).
 - Flash over Wi-Fi (laptop on the same Wi-Fi as the board): `tools/ota.sh obd-logger.local <admin pw> <bin>`,
   or the browser page `http://obd-logger.local/update`. USB only for first flash / recovery / partition change:
   `tools/flash-usb.sh obd_logger <port>`.
