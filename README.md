@@ -1,5 +1,9 @@
 # Van logger: OBD-II and Eberspächer heater → Google Sheets
 
+> **OBD logger:** the actively developed version (0.3.x, backup phone hotspot, dashboard, analysis) is
+> [polishrandom/sprinter-health](https://github.com/polishrandom/sprinter-health). This repo keeps the original
+> OBD logger, the Eberspächer heater logger and the bench tools.
+
 ESP32 firmware for a campervan, no Raspberry Pi needed. Data goes to a Google Sheet in your own Google account.
 
 - **OBD logger** (`firmware/obd_logger`, ESP32-S3 Super Mini) reads a cheap **Wi-Fi ELM327** OBD dongle:
